@@ -67,7 +67,7 @@ export const projects = [
   },
   {
     id: 3,
-    name: 'GHOST SHELL',
+    name: 'Qudratillo',
     desc: 'Real-time intrusion detection system with behavioral analysis and honeypot deployment.',
     tags: ['Go', 'Docker', 'ML'],
     status: 'ACTIVE',
@@ -76,7 +76,7 @@ export const projects = [
   },
   {
     id: 4,
-    name: 'CIPHER VAULT',
+    name: 'detecting',
     desc: 'Quantum-resistant password manager with biometric authentication and secure cloud sync.',
     tags: ['React', 'WebAssembly', 'AES-256'],
     status: 'STABLE',
@@ -101,8 +101,8 @@ export const skills = [
 export const ipTracker = {
   ip: '195.43.128.77',
   hostname: 'tor-exit-node.anonymous.net',
-  city: 'Frankfurt',
-  country: 'Germany',
+  city: 'Toshkent',
+  country: 'uzbekistan',
   isp: 'Hetzner Online GmbH',
   org: 'AS24940',
   proxy: true,
