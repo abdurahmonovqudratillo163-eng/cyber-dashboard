@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const CONTACT_CHANNELS = [
   { label: 'ENCRYPTED EMAIL', val: 'operator@cyberosec.net', icon: '◉', color: 'text-cyber-green' },
-  { label: 'SECURE SIGNAL', val: '+1 (XXX) XXX-XXXX', icon: '◈', color: 'neon-blue' },
+  { label: 'SECURE SIGNAL', val: '+998 944536006', icon: '◈', color: 'neon-blue' },
   { label: 'ONION ADDR', val: 'cyberop7x...onion', icon: '◆', color: 'neon-yellow' },
   { label: 'PGP KEY', val: '0xDEADBEEF 4A2F...', icon: '⬡', color: 'neon-red' },
 ];

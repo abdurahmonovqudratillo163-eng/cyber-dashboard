@@ -32,8 +32,8 @@ export default function Home({ onNavigate }) {
             // OPERATOR PROFILE LOADED
           </div>
           <h1 className="text-5xl md:text-7xl font-display font-black leading-none mb-2">
-            <span className="neon-text block">GHOST</span>
-            <span className="text-white/10 block">_PROTOCOL</span>
+            <span className="neon-text block">SADOQAT</span>
+            <span className="text-white/10 block">_HACKED</span>
           </h1>
           <div className="text-xl md:text-2xl font-mono mt-4 h-8">
             <TypingText
